@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade WEB Storage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body id="body">
+
+    <main class="flex flex-col p-8 max-w-md">
+
+        <!-- ATIVIDADE 1 - LER NOME, ADICIONAR AO LOCAL STORAGE E RETORNAR ELE  -->
+        <label for="nome" class="font-semibold">Nome</label>
+        <input type="text" id="nome" class="border p-2 mb-4" placeholder="Insira seu nome aqui"/>
+        <button id="salvar" onclick="salvarNome()" class="bg-blue-500 text-white p-2 rounded font-semibold">Salvar Nome</button>
+        <h3 id="bemvindo" class="text-xl font-semibold mt-2">Bem-vindo <span id="PrintarNome"></span></h3>
+        
+        <div class="py-8"></div>
+        
+        <!-- ATIVIDADE 2 - SALVAR TAREFA E ADICIONAR ELA A UMA LISTA -->
+        <div class="flex flex-col">
+            <label for="tarefa" class="font-medium">Insira o título da tarefa</label>
+            <input type="text" id="tarefaInput" placeholder="Título da Tarefa aqui" class="border p-2 mb-4"/>
+            <button id="salvarTarefa" onclick="adicionarTarefa()" class="bg-green-500 text-white p-2 rounded font-semibold">Salvar Tarefa</button>
+            <h3 class="text-2xl font-bold mt-4">Lista de Tarefas</h3>
+            
+            <ul class="flex flex-col gap-4 mt-4" id="listaTarefas">
+
+            </ul>
+        
+        </div>
+        
+        <div class="py-8"></div>
+        
+        <!-- ATIVIDADE 3 - CONTAGEM DE VEZES PÁGINAS RECARREGADAS -->
+        <div class="flex flex-col">
+            <h3 class="text-2xl font-bold mt-4">Total de Visitas</h3>
+            <p>Visitas: <span id="visitas">1</span></p>
+        </div>
+        
+        <div class="py-8"></div>
+
+        <!-- ATIVIDADE 4 - ALTERAR TEMA CLARO OU ESCURO -->
+        <div class="flex flex-row gap-4">
+            <button class="bg-yellow-500 text-white py-2 px-4 rounded font-semibold" id="btnTemaClaro">Claro</button>
+            <button class="bg-red-500 text-white py-2 px-4 rounded font-semibold" id="btnTemaEscuro">Escuro</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

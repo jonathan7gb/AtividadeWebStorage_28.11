@@ -1,0 +1,10 @@
+#body.escuro{
+    color: white;
+    background-color: black;
+}
+
+#body.claro{
+    color: black;
+    background-color: white;
+}
+
